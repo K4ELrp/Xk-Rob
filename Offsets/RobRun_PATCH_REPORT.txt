@@ -1,0 +1,472 @@
+DIFF RobRun_Offsets.hpp  old=2026-12-04  new=2026-12-11
+fields : changed=103  added=17  removed=29
+rvas   : changed=73963  added=14  removed=36
+structs: added=3  removed=4
+
+--- FIELDS CHANGED (todos) ---
+Framework.Network.Client.Host::EnetHost::_compression : 0x68 -> 0x60
+Framework.Network.Client.Host::EnetHost::_isChecksumEnabled : 0x60 -> 0x5C
+Framework.Network.Client.Host::EnetHost::_isStatisticEnabled : 0x70 -> 0x68
+Framework.Network.Client.Host::EnetHost::_now : 0x78 -> 0x70
+Framework.Network.Client.Host::EnetHost::_peers : 0x80 -> 0x78
+Framework.Network.Client.Host::EnetHost::_pingInterval : 0x54 -> 0x50
+Framework.Network.Client.Host::EnetHost::_receiveBufferSize : 0x58 -> 0x54
+Framework.Network.Client.Host::EnetHost::_sendBufferSize : 0x5C -> 0x58
+Framework.Network.Client.Host::EnetHost::_statisticUpdateTime : 0x74 -> 0x6C
+Framework.Network.Client.Host::EnetHost::_throttleInterval : 0x50 -> 0x4C
+Framework.Network.Client.Host::EnetHost::_timeoutMaximum : 0x4C -> 0x48
+Framework.Network.Client.Host::EnetHost::_timeoutMinimum : 0x48 -> 0x44
+Framework.Network.Client.Host::EnetHost::_updateTime : 0x44 -> 0x40
+Game.Battle.EntityModel.CargoExchanger::CargoExchangerTargetProvider::_targetAction : 0x60 -> 0x58
+Game.Battle.EntityModel.CargoSeller::CargoSellerViewTargetProvider::_locationSector : 0x50 -> 0x48
+Game.Battle::BattleScreenFactory::_battleBuffAdapter : 0xC0 -> 0xB8
+Game.Battle::BattleScreenFactory::_battleConnectionInfo : 0x78 -> 0x70
+Game.Battle::BattleScreenFactory::_battleEntitiesModel : 0x88 -> 0x80
+Game.Battle::BattleScreenFactory::_battleMode : 0x30 -> 0x28
+Game.Battle::BattleScreenFactory::_battleModel : 0x28 -> 0x20
+Game.Battle::BattleScreenFactory::_battleScreenContent : 0x38 -> 0x30
+Game.Battle::BattleScreenFactory::_buildingMapMarkerModels : 0xB8 -> 0xB0
+Game.Battle::BattleScreenFactory::_builtInScreenContent : 0x48 -> 0x40
+Game.Battle::BattleScreenFactory::_crouchStandUpModel : 0x80 -> 0x78
+Game.Battle::BattleScreenFactory::_gameConfig : 0xB0 -> 0xA8
+Game.Battle::BattleScreenFactory::_globalScreenContent : 0x40 -> 0x38
+Game.Battle::BattleScreenFactory::_inputActions : 0x50 -> 0x48
+Game.Battle::BattleScreenFactory::_inputHandlersManager : 0x60 -> 0x58
+Game.Battle::BattleScreenFactory::_interactRaycastModel : 0xA8 -> 0xA0
+Game.Battle::BattleScreenFactory::_locationScreenViewModel : 0xA0 -> 0x98
+Game.Battle::BattleScreenFactory::_networkStatusModel : 0x68 -> 0x60
+Game.Battle::BattleScreenFactory::_roomConnections : 0x70 -> 0x68
+Game.Battle::BattleScreenFactory::_scheduler : 0x98 -> 0x90
+Game.Battle::BattleScreenFactory::_uiContainersView : 0x90 -> 0x88
+Game.Battle::BattleScreenFactory::_updaterPool : 0x58 -> 0x50
+Game.Global.Party::PartyModel::BecomeRobberReadyCheckEndTs : 0x70 -> 0x88
+Game.Global.Party::PartyModel::BecomeRobberReadyCheckEntityId : 0x78 -> 0x90
+Game.Global.Party::PartyModel::CopRecruitingReadyCheckEndTs : 0x80 -> 0x98
+Game.Global.Party::PartyModel::IsAllMembersInRealm : 0x61 -> 0x78
+Game.Global.Party::PartyModel::IsAllMembersNotInRealm : 0x62 -> 0x79
+Game.Global.Party::PartyModel::IsPlayerJoinPartyChatNotificationDuringThisSession : 0x98 -> 0xB0
+Game.Global.Party::PartyModel::MembersInLocationCount : 0x64 -> 0x7C
+Game.Global.Party::PartyModel::PartyLogsSource : 0x90 -> 0xA8
+Game.Global.Party::PartyModel::PlayerPartyModel : 0x68 -> 0x80
+Game.Global.Party::PartyModel::Vehicles : 0x88 -> 0xA0
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_applyToBattle : 0x68 -> 0x60
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_battleConnectionModel : 0x70 -> 0x68
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_changeTasks : 0x50 -> 0x48
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_emotionSlotsToSend : 0x58 -> 0x50
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_introCinematicModel : 0x78 -> 0x70
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_localizationKeys : 0x28 -> 0x20
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_personalNotificationModel : 0x40 -> 0x38
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_roomConnections : 0x60 -> 0x58
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_skinCenterModel : 0x38 -> 0x30
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_skinCenterSceneModel : 0x20 -> 0x18
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_skinsCheatStateModel : 0x30 -> 0x28
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_soundModel : 0x48 -> 0x40
+Game.MainMenu::MainMenuCustomizationUpdater::_customizationModel : 0x48 -> 0x38
+Game.MainMenu::MainMenuCustomizationUpdater::_femaleCustomizationViewModel : 0x58 -> 0x48
+Game.MainMenu::MainMenuCustomizationUpdater::_mainMenuModel : 0x28 -> 0x20
+Game.MainMenu::MainMenuCustomizationUpdater::_maleCustomizationViewModel : 0x50 -> 0x40
+Game.MainMenu::MainMenuCustomizationUpdater::_sceneView : 0x38 -> 0x28
+Game.MainMenu::MainMenuCustomizationUpdater::_updater : 0x60 -> 0x50
+Game.MainMenu::MainMenuCustomizationUpdater::_userRegionModel : 0x40 -> 0x30
+Game.MainMenu::MainMenuLoadingModelUpdater::_femaleLoadingModel : 0x28 -> 0x20
+Game.MainMenu::MainMenuLoadingModelUpdater::_initialized : 0x30 -> 0x28
+Game.MainMenu::MainMenuLoadingModelUpdater::_maleLoadingModel : 0x20 -> 0x18
+Game.MainMenu::MainMenuScreenFactory::_gameConfig : 0x80 -> 0x70
+Game.MainMenu::MainMenuScreenFactory::_inputActions : 0x58 -> 0x50
+Game.MainMenu::MainMenuScreenFactory::_inputHandlersManager : 0x50 -> 0x48
+Game.MainMenu::MainMenuScreenFactory::_mainMenuModalDialogFactory : 0x88 -> 0x78
+Game.MainMenu::MainMenuScreenFactory::_regionUserInitedModel : 0x78 -> 0x68
+Game.MainMenu::MainMenuScreenFactory::_roomConnections : 0x68 -> 0x60
+Game.MainMenu::MainMenuScreenFactory::_uiContainersView : 0x60 -> 0x58
+Game.MainMenu::MainMenuScreenFactory::_updaterPool : 0x90 -> 0x80
+Game.MainMenu::RegionsPingUpdater::_dns : 0x20 -> 0x18
+Game.MainMenu::RegionsPingUpdater::_isInited : 0x39 -> 0x31
+Game.MainMenu::RegionsPingUpdater::_isRequesting : 0x38 -> 0x30
+Game.MainMenu::RegionsPingUpdater::_now : 0x28 -> 0x20
+Game.MainMenu::RegionsPingUpdater::_unityPing : 0x30 -> 0x28
+Game.Network::RegionSwitchProcessingUpdater::_networkStatusModel : 0x20 -> 0x28
+Game.Network::RegionSwitchProcessingUpdater::_startTime : 0x38 -> 0x60
+Game.Network::RegionSwitchProcessingUpdater::_wasStarted : 0x30 -> 0x58
+Game::GameModel::ConnectionState : 0x60 -> 0x58
+Game::GameModel::HardwareWarningDialogModel : 0x80 -> 0x78
+Game::GameModel::LoadScreensModel : 0x58 -> 0x50
+Game::GameModel::MobileConnectionDialogModel : 0x70 -> 0x68
+Game::GameModel::NetworkStatusModel : 0x88 -> 0x80
+Game::GameModel::ReconnectDialogModel : 0x68 -> 0x60
+Game::GameModel::RegionUserData : 0xA8 -> 0xA0
+Game::GameModel::RegionUserInitedModel : 0x48 -> 0x40
+Game::GameModel::RegionUserReceivedRequestsModel : 0x98 -> 0x90
+Game::GameModel::ReloadAddressablesDialogModel : 0x78 -> 0x70
+Game::GameModel::StartGameModel : 0x50 -> 0x48
+Game::GameModel::UserData : 0xA0 -> 0x98
+Game::GameModel::UserInitedModel : 0x40 -> 0x38
+Game::GameModel::UserReceivedRequestsModel : 0x90 -> 0x88
+Models.Data.Settlement::SettlementCommonPartData::HasOwner : 0x50 -> 0x38
+Models.Data.Settlement::SettlementCommonPartData::IsCentralSectorHasOwner : 0x48 -> 0x30
+Models.Data.Settlement::SettlementCommonPartData::IsSectorHasOwner : 0x40 -> 0x28
+Models.Data::UserClientPartData::ChatMessages : 0x50 -> 0x48
+Models.Data::UserClientPartData::SendMessageInChatExpiringResourceAmount : 0x60 -> 0x58
+Models.Data::UserClientPartData::SendMessageInChatExpiringResourceTs : 0x58 -> 0x50
+
+--- FIELDS REMOVED (top 200) ---
+Framework.Network.Client.Host::EnetHost::_maxConnections : 0x40
+Game.Battle.EntityModel.CargoExchanger::CargoExchangerTargetProvider::_settlementModel : 0x58
+Game.Battle.EntityModel.CargoSeller::CargoSellerViewTargetProvider::_settlementModel : 0x48
+Game.Battle.Taxes.Settlement::TaxCollectionSettlementModelUpdater::_publicIdModel : 0x30
+Game.Battle::BattleScreenFactory::_regionUserInitedModel : 0x20
+Game.Global::SwitchRealmButtonInteractableUpdater::_regionModel : 0x38
+Game.Global::UserCryptoCoinsModel::_userCoinsData : 0x10
+Game.Global::UserCryptoCoinsModel::_userRegionCoinsData : 0x18
+Game.Global::UserCryptoCoinsModel::_userRegionInitedModel : 0x20
+Game.MainMenu.SkinCenter::SkinCenterConfirmUpdater::_regionUserInitedModel : 0x18
+Game.MainMenu::MainMenuCustomizationUpdater::_disposable : 0x78
+Game.MainMenu::MainMenuCustomizationUpdater::_isInRegion : 0x70
+Game.MainMenu::MainMenuCustomizationUpdater::_mainMenuGlobalModel : 0x20
+Game.MainMenu::MainMenuCustomizationUpdater::_networkStatusModel : 0x30
+Game.MainMenu::MainMenuCustomizationUpdater::_updaters : 0x68
+Game.MainMenu::MainMenuGlobalModel::_regionUserData : 0x10
+Game.MainMenu::MainMenuGlobalModel::UserCustomizationVersionModel : 0x18
+Game.MainMenu::MainMenuGlobalModel::UserSkinCenterModel : 0x20
+Game.MainMenu::MainMenuLoadingModelUpdater::_mainMenuGlobalModel : 0x18
+Game.MainMenu::MainMenuScreenFactory::_connectionState : 0x48
+Game.MainMenu::MainMenuScreenFactory::_mainMenuGlobalModel : 0x70
+Game.MainMenu::RegionsPingUpdater::_mainMenuGlobalModel : 0x18
+Game.Network::RegionSwitchProcessingUpdater::_now : 0x28
+Game::GameModel::MainMenuGlobalModel : 0x38
+Models.Data.Settlement::SettlementCommonPartData::OwnerClanTag : 0x38
+Models.Data.Settlement::SettlementCommonPartData::OwnerNickname : 0x30
+Models.Data.Settlement::SettlementCommonPartData::OwnerPublicId : 0x28
+Models.Data::UserClientPartData::CustomizationVersion : 0x48
+Models.Models.Triggers.TriggersCollection::TriggersCollection::_items : 0x10
+
+--- FIELDS ADDED (top 200) ---
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel::_settlementOwnershipModel : 0x28
+Framework.Core.MemoryOwner::MemoryOwner<T>::_arrayPool : 0x0
+Framework.Core.MemoryOwner::MemoryOwner<T>::_poolCount : 0x0
+Framework.Network.Client.Host::EnetHost::_peerCount : 0x80
+Game.Battle.Taxes.Settlement::TaxCollectionSettlementModelUpdater::_isPlayerOwner : 0x30
+Game.Battle::ClientSettlementOwnershipModel::_globalModel : 0x10
+Game.Global.Party::PartyModel::PartyInviteModels : 0x68
+Game.Global.Party::PartyModel::PartyMemberModels : 0x70
+Game.Global::SwitchRealmButtonInteractableUpdater::_userRegionModel : 0x38
+Game.Global::SwitchRealmLocalization::RegionSwitchFailed : 0x88
+Game.Network::RegionSwitchProcessingUpdater::_endGameModel : 0x38
+Game.Network::RegionSwitchProcessingUpdater::_globalScreenContent : 0x48
+Game.Network::RegionSwitchProcessingUpdater::_inputActions : 0x50
+Game.Network::RegionSwitchProcessingUpdater::_modalDialogModel : 0x20
+Game.Network::RegionSwitchProcessingUpdater::_userNow : 0x40
+Game.Network::RegionSwitchProcessingUpdater::_userRegionModel : 0x30
+Models.Models.RegularGrids::RegularGrids::Grids : 0x18
+
+--- RVAS CHANGED (top 300) ---
+Client.Models.LocationBuilderPlotsCollidersModel::LocationBuilderPlotsCollidersModel#0 : 0xE57240 -> 0xE56510
+Client.Models.LocationBuilderPlotsCollidersModel::LocationBuilderPlotsCollidersModel#1 : 0xE571E0 -> 0xE564B0
+Client.Models.LocationBuilderPlotsDamageZonesModel::LocationBuilderPlotsDamageZonesModel#0 : 0xE57510 -> 0xE567E0
+Client.Models.LocationBuilderPlotsDamageZonesModel::LocationBuilderPlotsDamageZonesModel#1 : 0xE574B0 -> 0xE56780
+Client.Models.LocationBuilderPlotSlotCollidersModel::LocationBuilderPlotSlotCollidersModel#0 : 0xE56D40 -> 0xE56010
+Client.Models.LocationBuilderPlotSlotCollidersModel::LocationBuilderPlotSlotCollidersModel#1 : 0x7E8F70 -> 0x7E9F70
+Client.Models.LocationBuilderPlotSlotCollidersModel::LocationBuilderPlotSlotCollidersModel#2 : 0x7AD150 -> 0x7AE150
+Client.Models.LocationBuilderPlotSlotCollidersModel::LocationBuilderPlotSlotCollidersModel#3 : 0xE56CE0 -> 0xE55FB0
+Client.Models.LocationBuilderPlotSlotDamageZonesModel::LocationBuilderPlotSlotDamageZonesModel#0 : 0xE57040 -> 0xE56310
+Client.Models.LocationBuilderPlotSlotDamageZonesModel::LocationBuilderPlotSlotDamageZonesModel#1 : 0x7EE410 -> 0x7EF410
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#0 : 0x932C00 -> 0x951B50
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#1 : 0xE53740 -> 0xE52980
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#10 : 0xE53720 -> 0xE52960
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#2 : 0xE53640 -> 0xE52880
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#3 : 0xE53B80 -> 0xE52E50
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#4 : 0xE538A0 -> 0xE52AE0
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#5 : 0xE53A40 -> 0xE52CE0
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#6 : 0xE53B50 -> 0xE52DF0
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#7 : 0xE538C0 -> 0xE52B00
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#8 : 0xE539F0 -> 0xE52C60
+Client.Models.SettlementHelperModel::ClientSettlementHelperModel#9 : 0xE53880 -> 0xE52AC0
+ClientCore.AckSnapshots.SendAckSnapshotUpdater::SendAckSnapshotUpdater#0 : 0xE8D0E0 -> 0xE8C3B0
+ClientCore.AckSnapshots.SendAckSnapshotUpdater::SendAckSnapshotUpdater#1 : 0xE8D040 -> 0xE8C310
+ClientCore.AckSnapshots::AckSnapshotsModel#0 : 0x7EE410 -> 0x7EF410
+ClientCore.AckSnapshots::AckSnapshotsModel#1 : 0x8C5280 -> 0x8C6280
+ClientCore.AckSnapshots::AckSnapshotsModel#2 : 0x7AC710 -> 0x7AD710
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#0 : 0xE7F020 -> 0xE7E2F0
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#1 : 0xE7EE70 -> 0xE7E140
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#2 : 0xE7D6E0 -> 0xE7C9B0
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#3 : 0xE7E720 -> 0xE7D9F0
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#4 : 0xE7D9F0 -> 0xE7CCC0
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#5 : 0xE7EB20 -> 0xE7DDF0
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#6 : 0xE7EE30 -> 0xE7E100
+ClientCore.ApplyDataUpdater::ApplyDataUpdater#7 : 0xE7E5B0 -> 0xE7D880
+ClientCore.ApplyDataUpdater::ReceivedRequestsModel#0 : 0x8C18C0 -> 0x8C28C0
+ClientCore.ApplyDataUpdater::ReceivedRequestsModel#1 : 0x8C18D0 -> 0x8C28D0
+ClientCore.ApplyDataUpdater::ReceivedRequestsModel#2 : 0x7AC710 -> 0x7AD710
+ClientCore.BattleIncomingPackets::BattleDataPacket#0 : 0xE7FE00 -> 0xE7F0D0
+ClientCore.BattleIncomingPackets::BattleDataPacket#1 : 0xE7FE80 -> 0xE7F150
+ClientCore.BattleIncomingPackets::BattleDataPacket#10 : 0xE7FB30 -> 0xE7EE00
+ClientCore.BattleIncomingPackets::BattleDataPacket#11 : 0xE7F950 -> 0xE7EC20
+ClientCore.BattleIncomingPackets::BattleDataPacket#12 : 0xE7F9E0 -> 0xE7ECB0
+ClientCore.BattleIncomingPackets::BattleDataPacket#13 : 0xE7FE30 -> 0xE7F100
+ClientCore.BattleIncomingPackets::BattleDataPacket#14 : 0xE7F930 -> 0xE7EC00
+ClientCore.BattleIncomingPackets::BattleDataPacket#2 : 0x7EE410 -> 0x7EF410
+ClientCore.BattleIncomingPackets::BattleDataPacket#3 : 0x8C5280 -> 0x8C6280
+ClientCore.BattleIncomingPackets::BattleDataPacket#4 : 0x7E8F70 -> 0x7E9F70
+ClientCore.BattleIncomingPackets::BattleDataPacket#5 : 0x7EE480 -> 0x7EF480
+ClientCore.BattleIncomingPackets::BattleDataPacket#6 : 0xE7FD10 -> 0xE7EFE0
+ClientCore.BattleIncomingPackets::BattleDataPacket#7 : 0xE7FC50 -> 0xE7EF20
+ClientCore.BattleIncomingPackets::BattleDataPacket#8 : 0x95C180 -> 0x95CDC0
+ClientCore.BattleIncomingPackets::BattleDataPacket#9 : 0x95C150 -> 0x95CD90
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#0 : 0xE7FE00 -> 0xE7F0D0
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#1 : 0xE868A0 -> 0xE85B70
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#10 : 0xE86820 -> 0xE85AF0
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#11 : 0xE7FE30 -> 0xE7F100
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#12 : 0xE7F930 -> 0xE7EC00
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#2 : 0xE86730 -> 0xE85A00
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#3 : 0xE86720 -> 0xE859F0
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#4 : 0x94E1C0 -> 0x94EF50
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#5 : 0x94E190 -> 0x94EF20
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#6 : 0xE86710 -> 0xE859E0
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#7 : 0xE86670 -> 0xE85940
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#8 : 0x909DA0 -> 0x90ADA0
+ClientCore.BattleIncomingPackets::InitBattleIncomingPacket#9 : 0xE86700 -> 0xE859D0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#0 : 0xE921D0 -> 0xE914A0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#1 : 0xE92200 -> 0xE914D0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#10 : 0x909DA0 -> 0x90ADA0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#11 : 0xE91E30 -> 0xE91100
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#12 : 0xE92100 -> 0xE913D0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#13 : 0xE92180 -> 0xE91450
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#14 : 0xE91D80 -> 0xE91050
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#2 : 0x7AD150 -> 0x7AE150
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#3 : 0x9C3590 -> 0x9C4300
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#4 : 0xE92010 -> 0xE912E0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#5 : 0xE91F50 -> 0xE91220
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#6 : 0x94E1C0 -> 0x94EF50
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#7 : 0x94E190 -> 0x94EF20
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#8 : 0xE91ED0 -> 0xE911A0
+ClientCore.BattleIncomingPackets::UpdateDiffBattleIncomingPacket#9 : 0xE91DA0 -> 0xE91070
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#0 : 0xE7FE00 -> 0xE7F0D0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#1 : 0xE92450 -> 0xE91720
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#10 : 0xE923D0 -> 0xE916A0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#11 : 0xE7FE30 -> 0xE7F100
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#12 : 0xE7F930 -> 0xE7EC00
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#2 : 0xE922E0 -> 0xE915B0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#3 : 0xE86720 -> 0xE859F0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#4 : 0x94E1C0 -> 0x94EF50
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#5 : 0x94E190 -> 0x94EF20
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#6 : 0xE86710 -> 0xE859E0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#7 : 0xE92250 -> 0xE91520
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#8 : 0x909DA0 -> 0x90ADA0
+ClientCore.BattleIncomingPackets::UpdateWholeBattleIncomingPacket#9 : 0xE86700 -> 0xE859D0
+ClientCore.Builder::LocationBuilderModelPlotsUpdater#0 : 0xE86A90 -> 0xE85D60
+ClientCore.Builder::LocationBuilderModelPlotsUpdater#1 : 0xE868F0 -> 0xE85BC0
+ClientCore.Builder::LocationPlotSpotsModelUpdater#0 : 0xE88610 -> 0xE878E0
+ClientCore.Builder::LocationPlotSpotsModelUpdater#1 : 0xE88470 -> 0xE87740
+ClientCore.Builder::LocationPlotSpotsModelUpdater#2 : 0xE88380 -> 0xE87650
+ClientCore.Builder::LocationPlotSpotsModelUpdater#3 : 0xE882B0 -> 0xE87580
+ClientCore.Builder::LocationPlotSpotsUpdater#0 : 0x950DC0 -> 0x951B50
+ClientCore.Builder::LocationPlotSpotsUpdater#1 : 0xE886B0 -> 0xE87980
+ClientCore.Builder::PlotCollidersUpdater#0 : 0xE89AB0 -> 0xE88D80
+ClientCore.Builder::PlotCollidersUpdater#1 : 0xE89710 -> 0xE889E0
+ClientCore.Builder::PlotCollidersUpdater#2 : 0xE89430 -> 0xE88700
+ClientCore.Builder::PlotCollidersUpdater#3 : 0xE89550 -> 0xE88820
+ClientCore.Builder::PlotConstructionBlockingColliderUpdater#0 : 0xE8A1A0 -> 0xE89470
+ClientCore.Builder::PlotConstructionBlockingColliderUpdater#1 : 0xE89E00 -> 0xE890D0
+ClientCore.Builder::PlotConstructionBlockingColliderUpdater#2 : 0xE89C30 -> 0xE88F00
+ClientCore.Builder::PlotConstructionBlockingColliderUpdater#3 : 0xE89DA0 -> 0xE89070
+ClientCore.Builder::PlotGarageSlotsUpdater#0 : 0xE8A4B0 -> 0xE89780
+ClientCore.Builder::PlotGarageSlotsUpdater#1 : 0xE8A2C0 -> 0xE89590
+ClientCore.Builder::PlotMainBuildingVehicleSlotUpdater#0 : 0xE8B060 -> 0xE8A330
+ClientCore.Builder::PlotMainBuildingVehicleSlotUpdater#1 : 0xE8AD20 -> 0xE89FF0
+ClientCore.Builder::PlotMainBuildingVehicleSlotUpdater#2 : 0xE8A960 -> 0xE89C30
+ClientCore.Builder::PlotMainBuildingVehicleSlotUpdater#3 : 0xE8ACC0 -> 0xE89F90
+ClientCore.Builder::PlotOutbuildingVehicleSlotUpdater#0 : 0xE8BA00 -> 0xE8ACD0
+ClientCore.Builder::PlotOutbuildingVehicleSlotUpdater#1 : 0xE8B750 -> 0xE8AA20
+ClientCore.Builder::PlotOutbuildingVehicleSlotUpdater#2 : 0xE8B120 -> 0xE8A3F0
+ClientCore.Builder::PlotOutbuildingVehicleSlotUpdater#3 : 0xE8B6F0 -> 0xE8A9C0
+ClientCore.CharacterSlotsModel::CharacterSlotsModelUpdater#0 : 0x7AC940 -> 0x7AD940
+ClientCore.CharacterSlotsModel::CharacterSlotsModelUpdater#1 : 0xE80960 -> 0xE7FC30
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#0 : 0x7E73A0 -> 0x7E83A0
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#1 : 0x8C1F10 -> 0x8C2F10
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#10 : 0xE81970 -> 0xE80C40
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#11 : 0xE81860 -> 0xE80B30
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#12 : 0xE81B60 -> 0xE80E30
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#2 : 0xE81750 -> 0xE80A20
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#3 : 0xE81530 -> 0xE80800
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#4 : 0xE816F0 -> 0xE809C0
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#5 : 0xE81900 -> 0xE80BD0
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#6 : 0xE81AF0 -> 0xE80DC0
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#7 : 0xE81CB0 -> 0xE80F80
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#8 : 0xE81A10 -> 0xE80CE0
+ClientCore.CharacterSlotsModel::ClientCharacterSlotsModel#9 : 0xE81A80 -> 0xE80D50
+ClientCore.ClanBattle::ClanBattleUpdater#0 : 0x7AC940 -> 0x7AD940
+ClientCore.ClanBattle::ClanBattleUpdater#1 : 0xE81270 -> 0xE80540
+ClientCore.DataBackups::DataBackups#0 : 0xE82860 -> 0xE81B30
+ClientCore.DataBackups::DataBackups#1 : 0xE82440 -> 0xE81710
+ClientCore.DataBackups::DataBackups#2 : 0xE82390 -> 0xE81660
+ClientCore.DataBackups::DataBackups#3 : 0xE82020 -> 0xE812F0
+ClientCore.DataBackups::DataBackups#4 : 0xE81F10 -> 0xE811E0
+ClientCore.DataBackups::DataBackups#5 : 0xE82140 -> 0xE81410
+ClientCore.DataBackups::DataBackups#6 : 0xE829A0 -> 0xE81C70
+ClientCore.DataBackups::DataBackups#7 : 0xE82540 -> 0xE81810
+ClientCore.DataBackups::DataBackups#8 : 0xE82730 -> 0xE81A00
+ClientCore.DataBackups::DataBackups#9 : 0xE827D0 -> 0xE81AA0
+ClientCore.DataModel::DataModel#0 : 0xE830D0 -> 0xE823A0
+ClientCore.DataModel::DataModel#1 : 0x7E7A00 -> 0x7E8A00
+ClientCore.DataModel::DataModel#10 : 0xE82DC0 -> 0xE82090
+ClientCore.DataModel::DataModel#11 : 0xE82C30 -> 0xE81F00
+ClientCore.DataModel::DataModel#12 : 0xE82AD0 -> 0xE81DA0
+ClientCore.DataModel::DataModel#2 : 0x7EAFB0 -> 0x7EBFB0
+ClientCore.DataModel::DataModel#3 : 0x7AC000 -> 0x7AD000
+ClientCore.DataModel::DataModel#4 : 0x8E6FC0 -> 0x8E7FC0
+ClientCore.DataModel::DataModel#5 : 0x8E7130 -> 0x8E8130
+ClientCore.DataModel::DataModel#6 : 0xE82D80 -> 0xE82050
+ClientCore.DataModel::DataModel#7 : 0xE83320 -> 0xE825F0
+ClientCore.DataModel::DataModel#8 : 0xE82B30 -> 0xE81E00
+ClientCore.DataModel::DataModel#9 : 0xE82F90 -> 0xE82260
+ClientCore.DataModels::DataModels#0 : 0xE833F0 -> 0xE826C0
+ClientCore.DataModels::DataModels#1 : 0x7BCE70 -> 0x7BDE70
+ClientCore.DataModels::DataModels#10 : 0x91DEA0 -> 0x91EC30
+ClientCore.DataModels::DataModels#11 : 0x92D500 -> 0x92E290
+ClientCore.DataModels::DataModels#12 : 0xE83340 -> 0xE82610
+ClientCore.DataModels::DataModels#2 : 0x7E7A00 -> 0x7E8A00
+ClientCore.DataModels::DataModels#3 : 0x7EAFB0 -> 0x7EBFB0
+ClientCore.DataModels::DataModels#4 : 0x843100 -> 0x844100
+ClientCore.DataModels::DataModels#5 : 0x8B6F50 -> 0x8B7F50
+ClientCore.DataModels::DataModels#6 : 0x8B6F40 -> 0x8B7F40
+ClientCore.DataModels::DataModels#7 : 0x8E7030 -> 0x8E8030
+ClientCore.DataModels::DataModels#8 : 0x8E7040 -> 0x8E8040
+ClientCore.DataModels::DataModels#9 : 0x8E7110 -> 0x8E8110
+ClientCore.DataTickModel::DataTickModel#0 : 0x7EE410 -> 0x7EF410
+ClientCore.DataTickModel::DataTickModel#1 : 0x8C5280 -> 0x8C6280
+ClientCore.DataTickModel::DataTickModel#2 : 0x7AC710 -> 0x7AD710
+ClientCore.DataUpdate::DataUpdate#0 : 0x7AC940 -> 0x7AD940
+ClientCore.DataUpdate::DataUpdate#1 : 0xE83D00 -> 0xE82FD0
+ClientCore.DataUpdates::DataUpdates#0 : 0xE84080 -> 0xE83350
+ClientCore.DataUpdates::DataUpdates#1 : 0xE84120 -> 0xE833F0
+ClientCore.DataUpdates::DataUpdates#2 : 0xE84200 -> 0xE834D0
+ClientCore.DataUpdates::DataUpdates#3 : 0xE84250 -> 0xE83520
+ClientCore.DataUpdatesModel::DataUpdatesModel#0 : 0xE83E00 -> 0xE830D0
+ClientCore.DataUpdatesModel::DataUpdatesModel#1 : 0xE83F30 -> 0xE83200
+ClientCore.DataUpdatesModel::DataUpdatesModel#2 : 0xE83F90 -> 0xE83260
+ClientCore.DataUpdatesModel::DataUpdatesModel#3 : 0xE83D60 -> 0xE83030
+ClientCore.DataUpdatesModel::DataUpdatesModel#4 : 0xE83D60 -> 0xE83030
+ClientCore.DataUpdatesModel::DataUpdatesModel#5 : 0xE84000 -> 0xE832D0
+ClientCore.DebugShots.IncomingDebugShotsModel::IncomingDebugShotsModel#0 : 0xE86350 -> 0xE85620
+ClientCore.DebugShots.IncomingDebugShotsModel::IncomingDebugShotsModel#1 : 0x7EE410 -> 0x7EF410
+ClientCore.DebugShots.IncomingDebugShotsModel::IncomingDebugShotsModel#2 : 0xE86400 -> 0xE856D0
+ClientCore.DebugShots.IncomingDebugShotsModel::IncomingDebugShotsModel#3 : 0xE86460 -> 0xE85730
+ClientCore.Extensions::CharactersRuntimeModelsExtensions#0 : 0xE810E0 -> 0xE803B0
+ClientCore.Extensions::CharactersRuntimeModelsExtensions#1 : 0xE80F30 -> 0xE80200
+ClientCore.Extensions::CharactersRuntimeModelsExtensions#2 : 0xE80DF0 -> 0xE800C0
+ClientCore.Extensions::CharactersRuntimeModelsExtensions#3 : 0xE80D00 -> 0xE7FFD0
+ClientCore.Extensions::CharactersRuntimeModelsExtensions#4 : 0xE81150 -> 0xE80420
+ClientCore.GhApiClient::GhApiClient#0 : 0x7AC940 -> 0x7AD940
+ClientCore.GhApiClient::GhApiClient#1 : 0xE85B00 -> 0xE84DD0
+ClientCore.GhApiClient::GhApiClient#2 : 0xE85D60 -> 0xE85030
+ClientCore.GhApiClient::GhApiClient#3 : 0xE85C80 -> 0xE84F50
+ClientCore.GhApiClient::GhApiClient#4 : 0xE85920 -> 0xE84BF0
+ClientCore.GhApiClient::GhApiClient#5 : 0xE85A60 -> 0xE84D30
+ClientCore.GhApiClient::GhApiClient#6 : 0xE85BE0 -> 0xE84EB0
+ClientCore.Ghl::GameResponse#0 : 0xE85840 -> 0xE84B10
+ClientCore.Ghl::GameResponse#1 : 0xE858B0 -> 0xE84B80
+ClientCore.Ghl::GameResponse#10 : 0xE85640 -> 0xE84910
+ClientCore.Ghl::GameResponse#11 : 0xE85520 -> 0xE847F0
+ClientCore.Ghl::GameResponse#12 : 0x95C180 -> 0x95CDC0
+ClientCore.Ghl::GameResponse#13 : 0x95C150 -> 0x95CD90
+ClientCore.Ghl::GameResponse#14 : 0xE85380 -> 0xE84650
+ClientCore.Ghl::GameResponse#15 : 0xE85130 -> 0xE84400
+ClientCore.Ghl::GameResponse#16 : 0xE851C0 -> 0xE84490
+ClientCore.Ghl::GameResponse#17 : 0xE85730 -> 0xE84A00
+ClientCore.Ghl::GameResponse#18 : 0xE857D0 -> 0xE84AA0
+ClientCore.Ghl::GameResponse#19 : 0xE850C0 -> 0xE84390
+ClientCore.Ghl::GameResponse#2 : 0x7EE410 -> 0x7EF410
+ClientCore.Ghl::GameResponse#3 : 0x7EE490 -> 0x7EF490
+ClientCore.Ghl::GameResponse#4 : 0x7E8F70 -> 0x7E9F70
+ClientCore.Ghl::GameResponse#5 : 0x7EE480 -> 0x7EF480
+ClientCore.Ghl::GameResponse#6 : 0x7AD150 -> 0x7AE150
+ClientCore.Ghl::GameResponse#7 : 0x7AD190 -> 0x7AE190
+ClientCore.Ghl::GameResponse#8 : 0xE85900 -> 0xE84BD0
+ClientCore.Ghl::GameResponse#9 : 0xE85910 -> 0xE84BE0
+ClientCore.Ghl::LoginResponse#0 : 0x90A020 -> 0x90B020
+ClientCore.Ghl::LoginResponse#1 : 0xE88C00 -> 0xE87ED0
+ClientCore.Ghl::LoginResponse#10 : 0xE887C0 -> 0xE87A90
+ClientCore.Ghl::LoginResponse#11 : 0xE88B90 -> 0xE87E60
+ClientCore.Ghl::LoginResponse#12 : 0x909FE0 -> 0x90AFE0
+ClientCore.Ghl::LoginResponse#13 : 0x909D80 -> 0x90AD80
+ClientCore.Ghl::LoginResponse#2 : 0x7EE410 -> 0x7EF410
+ClientCore.Ghl::LoginResponse#3 : 0x7EE490 -> 0x7EF490
+ClientCore.Ghl::LoginResponse#4 : 0xE88AA0 -> 0xE87D70
+ClientCore.Ghl::LoginResponse#5 : 0xE88A30 -> 0xE87D00
+ClientCore.Ghl::LoginResponse#6 : 0x95C180 -> 0x95CDC0
+ClientCore.Ghl::LoginResponse#7 : 0x95C150 -> 0x95CD90
+ClientCore.Ghl::LoginResponse#8 : 0xE88960 -> 0xE87C30
+ClientCore.Ghl::LoginResponse#9 : 0xE888D0 -> 0xE87BA0
+ClientCore.Http::HttpFail#0 : 0x90A020 -> 0x90B020
+ClientCore.Http::HttpFail#1 : 0xE86300 -> 0xE855D0
+ClientCore.Http::HttpFail#10 : 0xE85F50 -> 0xE85220
+ClientCore.Http::HttpFail#11 : 0xE85E40 -> 0xE85110
+ClientCore.Http::HttpFail#12 : 0x909FE0 -> 0x90AFE0
+ClientCore.Http::HttpFail#13 : 0x909D80 -> 0x90AD80
+ClientCore.Http::HttpFail#2 : 0x7EE410 -> 0x7EF410
+ClientCore.Http::HttpFail#3 : 0x7EE490 -> 0x7EF490
+ClientCore.Http::HttpFail#4 : 0xE86120 -> 0xE853F0
+ClientCore.Http::HttpFail#5 : 0xE86210 -> 0xE854E0
+ClientCore.Http::HttpFail#6 : 0xE860B0 -> 0xE85380
+ClientCore.Http::HttpFail#7 : 0x95C180 -> 0x95CDC0
+ClientCore.Http::HttpFail#8 : 0x95C150 -> 0x95CD90
+ClientCore.Http::HttpFail#9 : 0xE85FE0 -> 0xE852B0
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#0 : 0xE80150 -> 0xE7F420
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#1 : 0xE801A0 -> 0xE7F470
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#2 : 0xE7FED0 -> 0xE7F1A0
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#3 : 0xE7FFA0 -> 0xE7F270
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#4 : 0xE7FF40 -> 0xE7F210
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#5 : 0xE80000 -> 0xE7F2D0
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#6 : 0xE800F0 -> 0xE7F3C0
+ClientCore.Models.BattleEntityDataModels::BattleEntityDataModels#7 : 0xE80070 -> 0xE7F340
+ClientCore.Models.CheatModel::CheatModel#0 : 0x8C18C0 -> 0x8C28C0
+ClientCore.Models.CheatModel::CheatModel#1 : 0x8C18D0 -> 0x8C28D0
+ClientCore.Models.CheatModel::CheatModel#2 : 0x7AC710 -> 0x7AD710
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#0 : 0xE849A0 -> 0xE83C70
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#1 : 0xE84850 -> 0xE83B20
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#2 : 0xE84760 -> 0xE83A30
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#3 : 0xE84480 -> 0xE83750
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#4 : 0xE842D0 -> 0xE835A0
+ClientCore.Models.DelayedResponsesModel::DelayedResponsesModel#5 : 0xE84630 -> 0xE83900
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#0 : 0x8E7030 -> 0x8E8030
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#1 : 0x8E7040 -> 0x8E8040
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#10 : 0xE8C120 -> 0xE8B3F0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#11 : 0xE8BAC0 -> 0xE8AD90
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#12 : 0xE8BE20 -> 0xE8B0F0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#13 : 0xE8BD90 -> 0xE8B060
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#14 : 0xE8C0A0 -> 0xE8B370
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#15 : 0xE8BB50 -> 0xE8AE20
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#16 : 0xE8BEA0 -> 0xE8B170
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#17 : 0xE8BC70 -> 0xE8AF40
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#18 : 0xE8BFA0 -> 0xE8B270
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#19 : 0xE8BBE0 -> 0xE8AEB0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#2 : 0x8E7110 -> 0x8E8110
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#20 : 0xE8BF20 -> 0xE8B1F0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#21 : 0xE8BD00 -> 0xE8AFD0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#22 : 0xE8C020 -> 0xE8B2F0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#3 : 0x91DEA0 -> 0x91EC30
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#4 : 0x92D500 -> 0x92E290
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#5 : 0x8E70E0 -> 0x8E80E0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#6 : 0x7EAFB0 -> 0x7EBFB0
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#7 : 0x843100 -> 0x844100
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#8 : 0x8B6F50 -> 0x8B7F50
+ClientCore.Models.PredictionWorldEntitiesModel::PredictionWorldEntitiesModel#9 : 0x8B6F40 -> 0x8B7F40
+ClientCore.Models.VehiclesCollisionsModel::VehicleCollisionsWithBreakableCollidersModel#0 : 0xE92550 -> 0xE91820
+ClientCore.Models.VehiclesCollisionsModel::VehicleCollisionsWithBreakableCollidersModel#1 : 0xE924A0 -> 0xE91770
+ClientCore.Models.VehiclesCollisionsModel::VehicleCollisionsWithBreakableCollidersModel#2 : 0xE92500 -> 0xE917D0
+ClientCore.Models.VehiclesCollisionsModel::VehicleCollisionsWithBreakableCollidersModel#3 : 0xE925C0 -> 0xE91890
+ClientCore.Models.VehiclesCollisionsModel::VehiclesCollisionsModel#0 : 0xE93780 -> 0xE92A50
+ClientCore.Models.VehiclesCollisionsModel::VehiclesCollisionsModel#1 : 0xE93590 -> 0xE92860
+ClientCore.Models.VehiclesCollisionsModel::VehiclesCollisionsModel#2 : 0xE92A30 -> 0xE91D00
+ClientCore.Models.VehiclesCollisionsModel::VehiclesCollisionsModel#3 : 0xE92DC0 -> 0xE92090
+ClientCore.Models.VehiclesCollisionsModel::VehiclesCollisionsModel#4 : 0xE92640 -> 0xE91910
+
+--- STRUCTS ADDED (top 200) ---
+Client.Models.SettlementOwnershipModel::ISettlementOwnershipModel
+Game.Battle::ClientSettlementOwnershipModel
+Game.Global::SettlementOwnerRules
+
+--- STRUCTS REMOVED (top 200) ---
+Game.Global::UserCryptoCoinsModel
+Game.MainMenu::MainMenuGlobalModel
+Models.Models.Triggers.TriggersCollection::IUpdateTriggersCollection
+Models.Models.Triggers.TriggersCollection::TriggersCollection
